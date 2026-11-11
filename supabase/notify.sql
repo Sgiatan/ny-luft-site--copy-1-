@@ -33,7 +33,7 @@ begin
 
       -- Deliberately contains NOTHING the visitor typed (no title, no contact):
       -- keeps personal details out of chat tools and stops anyone sneaking in @-mentions or links.
-      msg := 'Ny notis väntar på godkännande på anslagstavlan (' || pending || ' totalt).';
+      msg := 'Ny notis väntar på godkännande på anslagstavlan (' || pending || ' totalt). https://supabase.com/dashboard/project/zuoyszcygxpnksajipuj/editor/17600?schema=public';
 
       perform net.http_post(
         url     := hook_url,

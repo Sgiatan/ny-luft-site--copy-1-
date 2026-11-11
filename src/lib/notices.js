@@ -1,7 +1,7 @@
 // Everything the website says to the database lives in this one small file.
 // It talks to Supabase's REST API directly, so there's nothing extra to install.
 // What visitors are allowed to do is decided by the rules in supabase/setup.sql,
-// not by this code – so it's safe that the key below is visible in the browser.
+// not by this code - so it's safe that the key below is visible in the browser.
 
 const URL = (import.meta.env.PUBLIC_SUPABASE_URL || '').replace(/\/$/, '');
 const KEY = import.meta.env.PUBLIC_SUPABASE_KEY;
